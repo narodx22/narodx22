@@ -1,11 +1,6 @@
-# Hi, I'm Narod 👋
+# Narod
 
-Developer interested in **AI agents**, **automation**, and **open-source web applications**.
+Building small tools, experimenting with AI agents, and working on open-source web apps.
 
-### Focus Areas
-- AI tools & LLM workflows
-- Modern web interfaces (React, TypeScript, Tailwind CSS)
-- Practical developer utilities
-
-### Recent Contributions
-- Contributed accessibility and RTL improvements to [lokal-chat-arabic](https://github.com/salahAldin0/lokal-chat-arabic)
+- [smart-sort](https://github.com/narodx22/smart-sort) — zero-dependency Python CLI that sorts files by extension with --dry-run.
+- Contributor to [lokal-chat-arabic](https://github.com/salahAldin0/lokal-chat-arabic) (RTL layout and accessibility fixes).
